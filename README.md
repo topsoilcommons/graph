@@ -1,4 +1,9 @@
-<style>
+# Relation
+
+**Relation** is the Beain movement for connection, memory, and the structure of meaning. It preserves the project's working purpose while giving it a place in the larger poetic theory of everything.
+
+> Notice what is present. Protect what is vulnerable. Leave a witness.
+
 .commons-bar{font:inherit;padding:1em 0;line-height:2}
 .commons-bar a,.commons-bar span{margin-right:1rem}
 .commons-bar span{font-weight:700}
